@@ -9,7 +9,7 @@ settings:
 
 database:
   protocol: "http"
-  host: "10.69.2.29"
+  host: "localhost"
   port: "8086"
   token: "QSZm9eEAIdhxgJh5XMlKemcg42ajndtIylr_KU4yywug3rVB5oOxXi7Z_ltkHpY1-yS2Y-NHiE82Co70pVk09A=="
   org: "pilzh"

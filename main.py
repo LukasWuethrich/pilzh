@@ -30,7 +30,7 @@ app = config.get_app_config()
 print(f'Configuration for {app.name} with version {app.version} loaded.')
 
 controller = Fox8STC(config.get_settings_config().port)
-controller.open() ## todo can rais exceptions!
+controller.open() ## todo can raise exceptions!
 
 db_config = config.get_database_config()
 database = InfluxConnector(

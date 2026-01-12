@@ -21,3 +21,19 @@ sudo systemctl enable --now influxdb
 influx setup
 
 
+# clone project
+git clone github.com /home/dietpi
+cd /home/dietpi/pilzh
+uv venv
+uv sync
+
+# copy pilzh.service to subfolder of systemd
+cp ./pilzh.servie sudo nano /etc/systemd/system/pilzh.service
+
+# reload systemd configuration, enable on booting and start service
+sudo systemctl daemon-reload
+sudo systemctl enable pilzh.service
+sudo systemctl start pilzh.service
+
+
+

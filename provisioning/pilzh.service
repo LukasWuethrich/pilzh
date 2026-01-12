@@ -1,0 +1,15 @@
+[Unit]
+Description=Service to read data from Fox 8STC
+After=network.target influxdb.service
+
+[Service]
+User=dietpi
+WorkingDirectory=/home/dietpi/pilzh
+ExecStart=/home/dietpi/pilzh/.venv/bin/python /home/dietpi/pilzh/main.py
+Restart=always
+RestartSec=5
+StandardOutput=inherit
+StandardError=inherit
+
+[Install]
+WantedBy=multi-user.target
