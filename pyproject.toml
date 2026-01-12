@@ -1,0 +1,12 @@
+[project]
+name = "pilzh"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "influxdb-client>=1.49.0",
+    "pymodbus>=3.11.3",
+    "pyserial>=3.5",
+    "pyyaml>=6.0.3",
+]

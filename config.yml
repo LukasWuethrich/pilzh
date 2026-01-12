@@ -1,0 +1,16 @@
+app:
+  name: Pilzh
+  version: 1.0.0
+
+settings:
+  port: 'COM3'
+  delay: 1              # delay between to commands
+  interval: 300         # interval to read out the sensor data
+
+database:
+  protocol: "http"
+  host: "10.69.2.29"
+  port: "8086"
+  token: "QSZm9eEAIdhxgJh5XMlKemcg42ajndtIylr_KU4yywug3rVB5oOxXi7Z_ltkHpY1-yS2Y-NHiE82Co70pVk09A=="
+  org: "pilzh"
+  room: "production1"
